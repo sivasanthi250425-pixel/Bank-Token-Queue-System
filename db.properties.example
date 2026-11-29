@@ -1,0 +1,10 @@
+# Local database configuration
+#
+# Copy this file to db.properties and replace the placeholder values with your local MySQL details.
+# db.properties is ignored by Git and must never be committed.
+
+db.driver=com.mysql.cj.jdbc.Driver
+db.url=jdbc:mysql://localhost:3306/bank_token_system?useSSL=false&serverTimezone=Asia/Kolkata&allowPublicKeyRetrieval=true
+db.username=your_mysql_username
+db.password=your_mysql_password
+average.service.minutes=5

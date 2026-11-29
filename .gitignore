@@ -1,0 +1,17 @@
+# Local secrets
+/db.properties
+*.local.properties
+
+# Compiled output
+bin/
+*.class
+
+# Eclipse metadata (keep .project and .classpath)
+.settings/
+.metadata/
+
+# Temporary and OS files
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
